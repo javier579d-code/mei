@@ -30,7 +30,8 @@ En muchas bibliotecas escolares, laboratorios o talleres, el control de préstam
 
 El siguiente diagrama muestra el recorrido principal al registrar un préstamo y validar la disponibilidad del recurso:
 
-![Diagrama de flujo del gestor de préstamos](diagrama-gestor-prestamos.png)
+![Diagrama de flujo del gestor de préstamos]<img width="2352" height="3975" alt="diagrama-gestor-prestamos" src="https://github.com/user-attachments/assets/4dbb59ab-0acc-402e-8ac3-f75e066aa492" />
+
 
 
 ### Flujo paso a paso (para dibujar tu diagrama)
