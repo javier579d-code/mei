@@ -45,13 +45,8 @@ El siguiente diagrama muestra el recorrido principal al registrar un préstamo y
    - **Sí:** Guarda el préstamo, calcula la fecha de devolución y cambia el estado del recurso a *Prestado*.
 5. **Salida y fin:** Muestra la confirmación del préstamo con su fecha de devolución y finaliza el proceso.
 
-## Tecnologías, instalación e integrantes
+## Integrantes
 
-- **Tecnologías:** [Indica aquí tu lenguaje, base de datos o herramientas, por ejemplo: Python, MySQL, HTML/CSS o draw.io para el diagrama].
-- **Instalación y uso:** [Escribe aquí los pasos para clonar, configurar y ejecutar el proyecto].
-- **Integrantes:** [Nombres y roles de cada estudiante].
+- **Curso:** [2DO Informática A].
+- **Integrantes:** [Krista Peralta, Mery Tenecora].
 
-
-## AUTORAS
--Integrantes; Krista Peralta, Mery Tenecora
--Curso: 2do Informática A
