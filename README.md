@@ -50,3 +50,8 @@ El siguiente diagrama muestra el recorrido principal al registrar un préstamo y
 - **Tecnologías:** [Indica aquí tu lenguaje, base de datos o herramientas, por ejemplo: Python, MySQL, HTML/CSS o draw.io para el diagrama].
 - **Instalación y uso:** [Escribe aquí los pasos para clonar, configurar y ejecutar el proyecto].
 - **Integrantes:** [Nombres y roles de cada estudiante].
+
+
+##AUTORAS
+-Integrantes; Krista Peralta, Mery Tenecora
+-Curso: 2do Informática A
