@@ -52,6 +52,6 @@ El siguiente diagrama muestra el recorrido principal al registrar un préstamo y
 - **Integrantes:** [Nombres y roles de cada estudiante].
 
 
-##AUTORAS
+## AUTORAS
 -Integrantes; Krista Peralta, Mery Tenecora
 -Curso: 2do Informática A
