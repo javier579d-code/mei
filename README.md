@@ -34,16 +34,10 @@ El siguiente diagrama muestra el recorrido principal al registrar un préstamo y
 
 
 
-### Flujo paso a paso (para dibujar tu diagrama)
-1. **Inicio:** El encargado o usuario abre el sistema y elige **Registrar préstamo**.
-2. **Entrada de datos:** Ingresa o selecciona el código del equipo/libro, los datos del usuario y los días de préstamo.
-3. **Decisión — ¿Recurso disponible?:**
-   - **No:** Muestra un mensaje indicando que el recurso no está disponible (y quién lo tiene o cuándo vence) y vuelve al menú o fin.
-   - **Sí:** Continúa al registro.
-4. **Decisión — ¿Datos completos y usuario válido?:**
-   - **No:** Solicita corregir o completar los datos faltantes.
-   - **Sí:** Guarda el préstamo, calcula la fecha de devolución y cambia el estado del recurso a *Prestado*.
-5. **Salida y fin:** Muestra la confirmación del préstamo con su fecha de devolución y finaliza el proceso.
+## Tecnologías
+- Lenguaje: indefinido
+- Base de datos: indefinido
+- Herramientas; Git, Github
 
 ## Integrantes
 
